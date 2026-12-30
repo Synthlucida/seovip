@@ -416,6 +416,13 @@
     .quick-wins li{background:#f6f6f6;}
     .quick-wins li strong{color:#111;}
   }
+  .pz-ad{max-width:760px;width:calc(100% - 32px);box-sizing:border-box;margin:32px auto;padding:22px;border:1px solid #7c5cff;border-radius:14px;background:rgba(124,92,255,.1);text-align:center;}
+  .pz-ad-tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;}
+  .pz-ad h2{font-size:20px;margin:8px 0;}
+  .pz-ad p{margin:0 0 16px;line-height:1.6;opacity:.85;}
+  .pz-ad-btn{display:inline-block;background:#7c5cff;color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:9px;margin:0 8px;}
+  .pz-ad-more{display:inline-block;color:inherit;font-size:14px;padding:10px 4px;}
+  @media print{.pz-ad{display:none;}}
 </style>
 </head>
 <body>
@@ -430,7 +437,7 @@
   <div class="topbar-spacer"></div>
   <div class="topbar-actions">
     <a class="save-btn" href="#articles" title="Články">📚 <span>Články</span></a>
-    <a class="save-btn" href="https://synthlucida.com/pagezen/" title="SYNTHLUCIDA PageZen">🌐 <span>PAGEZEN</span></a>
+    <a class="save-btn" href="https://synthlucida.com/pagezen/?lang=cs" title="SYNTHLUCIDA PageZen">🌐 <span>PAGEZEN</span></a>
     <a class="save-btn" href="https://synthlucida.com/hub-cz.html" title="Zpět na SYNTHLUCIDA">🏠 <span>SYNTHLUCIDA</span></a>
     <a class="save-btn" href="seochecker-en.html">EN</a>
   </div>
@@ -507,6 +514,14 @@
       </div>
     </section>
   </div>
+
+  <aside class="pz-ad" aria-label="PageZen">
+    <span class="pz-ad-tag">Tip od stejného tvůrce</span>
+    <h2>🌐 Potřebujete web? Poskládejte ho v PageZen</h2>
+    <p>Web nebo malý eshop vyplníte jako formulář, hned vidíte živý náhled a stáhnete hotové HTML. Zdarma, bez programování a bez registrace.</p>
+    <a class="pz-ad-btn" href="https://synthlucida.com/pagezen/?lang=cs" target="_blank" rel="noopener">Vytvořit web zdarma ↗</a>
+    <a class="pz-ad-more" href="https://synthlucida.com/pagezen/tvorba-webu-zdarma.html">Více o PageZen</a>
+  </aside>
 
   <section class="articles-wrap" id="articles">
     <div class="wrap">
@@ -641,6 +656,7 @@
       <p>Kvůli pohodlí si appka ukládá krátkou historii posledních kontrol (adresa/název souboru a skóre) — čistě lokálně ve vašem prohlížeči (localStorage). Nikam se neodesílá, nikdo jiný ji nevidí a kdykoliv ji můžete smazat tlačítkem „Smazat historii".</p>
       <p>Kontrola hodnotí jen nahraný HTML soubor tak, jak je — nenahrazuje audit od SEO specialisty ani neměří žebříčky ve vyhledávání.</p>
       <div class="footer-links">
+        <a href="https://synthlucida.com/pagezen/?lang=cs" target="_blank" rel="noopener">🌐 PageZen</a>
         <a href="landing_cz.html">O nástroji</a>
         <a href="privacy_cz.html">Ochrana údajů</a>
         <a href="https://synthlucida.com/hub-cz.html">🏠 SYNTHLUCIDA</a>
